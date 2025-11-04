@@ -1,3 +1,6 @@
+Link al repositori amb tot el codi y issues
+https://github.com/HectorPM28/Issue-For-Codequest.git
+
 # ⚔️ # CodeQuest: L’aventura del programador/a de videojocs
 
 # ⚠️ Anotació
